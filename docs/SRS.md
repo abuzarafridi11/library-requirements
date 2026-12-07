@@ -3,7 +3,7 @@
 ## Version History
 | Version | Date | Author | Approver | Change |
 |---|---|---|---|---|
-| 0.1 | 03-Jan | A. Khan | | Initial draft |
+| 1.0 | 20-Jan | A. Khan | Library Director | Baseline approved |
 
 ## Requirements
 | ID | Requirement | MoSCoW | Source | Acceptance criteria | Status |
